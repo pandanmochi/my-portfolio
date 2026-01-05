@@ -1,4 +1,4 @@
-import React from 'react'
+import React from "react";
 
 export default function About() {
   return (
@@ -18,9 +18,9 @@ export default function About() {
             </p>
             <p>
               The study program offers a balanced combination of theoretical and
-              practical knowledge, giving me insights into areas of Digital
-              Computing, Web-, App- and Game Development as well as Machine
-              Learning and Data Engineering.
+              practical knowledge and gave me insights into areas of Visual
+              Computing, Web-, App- and Game Development. During my studies and
+              career, I inadvertently specialized in Web Development.
             </p>
           </div>
           <div>
@@ -33,16 +33,18 @@ export default function About() {
           <div className="mb-8 xl:h-60">
             <p className="mb-5">
               Since September 2020, I have gained new insights into technologies
-              such as HTML/CSS and Javascript in combination with React and
-              headless Content Management Systems (Sanity, Directus) during my
+              such as HTML/CSS and Javascript with a taste of React during my
               time as an IT working student.
             </p>
-            <p>
+            <p className="mb-5">
               During my internship at a Mobile Fintech company, I worked with
               React Native to help maintain the Design System of their mobile
-              application. This included rewriting existing components or adding
-              new ones, bugfixing as well as deployment and testing with the
-              help of CI/CD.
+              application.
+            </p>
+            <p>
+              As a master student I started working at a automotive service
+              provider to create web-based applications for internal use with
+              React and TypeScript.
             </p>
           </div>
           <div>
@@ -52,5 +54,5 @@ export default function About() {
         </article>
       </div>
     </section>
-  )
+  );
 }
