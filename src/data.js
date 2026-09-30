@@ -74,11 +74,11 @@ export const skills = [
     icon: Si.SiPython,
   },
   {
-    name: "Unity",
-    icon: Si.SiUnity,
+    name: "Kubernetes",
+    icon: Si.SiKubernetes,
   },
   {
-    name: "Adobe Photoshop",
-    icon: Si.SiAdobephotoshop,
+    name: "Unity",
+    icon: Si.SiUnity,
   },
 ];
