@@ -23,10 +23,9 @@ export default function About() {
             </p>
             <p>
               I got the opportunity to work on several team projects with
-              clients, refining my experience in the field of web development.
-              My studies taught me the flexibility to adapt to new technologies
-              and frameworks, having worked on applications involving Python,
-              React, Vue, Unity, and more.
+              clients, refining my experience in the field of web development. I
+              have an additional interest for data science and engineering,
+              something that is reflected in my bachelor and master thesis!
             </p>
           </div>
           <div>
